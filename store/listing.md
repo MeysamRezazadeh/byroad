@@ -19,7 +19,7 @@ English
 ```
 Byroad routes only the websites you choose through your proxy. Everything else keeps using your normal connection, so you don't slow down every site or burn proxy bandwidth on pages that don't need it.
 
-It works with any SOCKS5, SOCKS4, HTTP or HTTPS proxy, including local clients like v2ray, Xray, Shadowsocks, Clash, or an SSH tunnel (ssh -D).
+It works with any SOCKS5, SOCKS4, HTTP or HTTPS proxy, whether it runs on your own computer, on a server you rent, or through an SSH tunnel.
 
 HOW IT WORKS
 • Enter your proxy's address once (for example 127.0.0.1:1080).
@@ -29,7 +29,7 @@ HOW IT WORKS
 FEATURES
 • Two modes: "Only my sites", or "Everything" with a list of sites that always go direct
 • The current tab is shown at the top with a one-click button to add or remove it
-• Ready-made sets for YouTube, Google, X, Instagram, Facebook, WhatsApp, Telegram, Discord, Reddit, ChatGPT, GitHub, Spotify, Netflix and Steam, including the CDN domains each one needs
+• Ready-made sets for popular services, including the extra content domains each one needs to load fully
 • Tick any open tab to route it
 • Right-click any page: "Use proxy for this site"
 • Warns you when the proxy can't be reached or when another extension is overriding the proxy settings
