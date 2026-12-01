@@ -3,7 +3,7 @@
 ## Store listing tab
 
 **Name** (comes from manifest.json)
-Byroad — Per-Site Proxy
+Byroad: Per-Site Proxy
 
 **Summary** (comes from manifest.json, max 132 characters)
 Send only the sites you pick through your SOCKS5 or HTTP proxy. Everything else stays on your normal connection.

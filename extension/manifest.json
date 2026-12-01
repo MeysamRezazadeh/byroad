@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Byroad — Per-Site Proxy",
+  "name": "Byroad: Per-Site Proxy",
   "short_name": "Byroad",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Send only the sites you pick through your SOCKS5 or HTTP proxy. Everything else stays on your normal connection.",
   "minimum_chrome_version": "116",
   "homepage_url": "https://github.com/MeysamRezazadeh/byroad",

@@ -89,9 +89,9 @@ function updateBadge(s, active) {
   chrome.action.setBadgeBackgroundColor({ color: '#1f6b4a' });
   if (chrome.action.setBadgeTextColor) chrome.action.setBadgeTextColor({ color: '#ffffff' });
   chrome.action.setTitle({
-    title: !active ? 'Byroad — off'
-      : s.proxyMode === 'global' ? 'Byroad — all traffic through ' + s.proxyUrl + ':' + s.proxyPort
-      : 'Byroad — ' + s.proxiedDomains.length + ' domains through ' + s.proxyUrl + ':' + s.proxyPort,
+    title: !active ? 'Byroad: off'
+      : s.proxyMode === 'global' ? 'Byroad: all traffic through ' + s.proxyUrl + ':' + s.proxyPort
+      : 'Byroad: ' + s.proxiedDomains.length + ' domains through ' + s.proxyUrl + ':' + s.proxyPort,
   });
 }
 

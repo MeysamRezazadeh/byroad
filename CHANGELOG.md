@@ -2,6 +2,12 @@
 
 All notable changes to Byroad are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-01
+
+### Changed
+- Extension name is now "Byroad: Per-Site Proxy".
+- Toolbar tooltip text uses the same style ("Byroad: off").
+
 ## [1.0.0] - 2026-11-26
 
 First public release.
@@ -18,4 +24,5 @@ First public release.
 - Light and dark themes.
 - Toolbar badge showing how many domains are routed.
 
+[1.0.1]: https://github.com/MeysamRezazadeh/byroad/releases/tag/v1.0.1
 [1.0.0]: https://github.com/MeysamRezazadeh/byroad/releases/tag/v1.0.0

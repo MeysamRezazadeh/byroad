@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <a href="https://chromewebstore.google.com/detail/kdnkbmoflnkpiecgkkmfgnlpapjdknhe"><strong>Install from the Chrome Web Store</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/kdnkbmoflnkpiecgkkmfgnlpapjdknhe"><img src="https://img.shields.io/chrome-web-store/v/kdnkbmoflnkpiecgkkmfgnlpapjdknhe?label=chrome%20web%20store" alt="Chrome Web Store version"></a>
+  <a href="https://chromewebstore.google.com/detail/kdnkbmoflnkpiecgkkmfgnlpapjdknhe"><img src="https://img.shields.io/chrome-web-store/users/kdnkbmoflnkpiecgkkmfgnlpapjdknhe" alt="Chrome Web Store users"></a>
   <a href="https://github.com/MeysamRezazadeh/byroad/actions/workflows/ci.yml"><img src="https://github.com/MeysamRezazadeh/byroad/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/MeysamRezazadeh/byroad/releases/latest"><img src="https://img.shields.io/github/v/release/MeysamRezazadeh/byroad" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/MeysamRezazadeh/byroad" alt="MIT license"></a>
@@ -34,6 +40,8 @@ Works with SOCKS5, SOCKS4, HTTP and HTTPS proxies, such as a local v2ray/Xray cl
 - Light and dark themes that follow your system.
 
 ## Install
+
+**From the Chrome Web Store (recommended):** [Byroad on the Chrome Web Store](https://chromewebstore.google.com/detail/kdnkbmoflnkpiecgkkmfgnlpapjdknhe). Updates install automatically.
 
 **From a release:** download `byroad-x.y.z.zip` from the [latest release](https://github.com/MeysamRezazadeh/byroad/releases/latest), unzip it, then follow the steps below and choose the unzipped folder.
 

@@ -11,9 +11,14 @@ $zip = Join-Path $dist "byroad-$version.zip"
 New-Item -ItemType Directory -Force $dist | Out-Null
 if (Test-Path $zip) { Remove-Item $zip -Force -Confirm:$false }
 
-# tar (built into Windows 10+) writes forward-slash paths, which the Web Store expects.
+# Windows' own tar (built into Windows 10+) writes forward-slash paths, which the Web Store
+# expects. Use it explicitly so Git Bash's tar on PATH can't take its place.
+$tar = Join-Path $env:SystemRoot 'System32\tar.exe'
+if (-not (Test-Path $tar)) { $tar = 'tar' }
+
 Push-Location $ext
-try { tar -a -c -f $zip * } finally { Pop-Location }
+try { & $tar -a -c -f $zip * } finally { Pop-Location }
+if ($LASTEXITCODE -ne 0) { throw "tar failed with exit code $LASTEXITCODE" }
 
 Write-Host "Created $zip"
-tar -t -f $zip
+& $tar -t -f $zip
